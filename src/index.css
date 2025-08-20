@@ -1,0 +1,7 @@
+html {
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
